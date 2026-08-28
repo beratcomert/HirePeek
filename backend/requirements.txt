@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+pdfminer.six
+python-docx
+dateparser
+pytest
+httpx
